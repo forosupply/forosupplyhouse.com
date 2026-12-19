@@ -24,6 +24,7 @@
   <link rel="icon" href="logo/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="logo/apple-touch-icon.png">
   <link rel="preload" href="fonts/overpass-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/overpass-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -38,79 +39,87 @@
 
   <main id="main">
     <section class="hero" id="top">
-      <div class="wrap">
-        <h1>Texas-based online retailer of everyday household and personal-care essentials.</h1>
-        <p class="lead">We work with authorized suppliers, buy by the case and sell online.</p>
-        <a class="btn" href="mailto:hello@forosupplyhouse.com?subject=Company%20profile%20request">Request our company profile</a>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Everyday essentials, bought by the case</h1>
+          <p class="lead">A Texas online retailer of household and personal-care products. We buy from authorized suppliers and sell on Amazon.</p>
+          <a class="btn" href="mailto:hello@forosupplyhouse.com?subject=Company%20profile%20request">Request our company profile</a>
+        </div>
+
+        <aside class="facts-sheet" aria-labelledby="facts-h">
+          <div class="sheet-heading">
+            <p class="document-type">Vendor setup / company record</p>
+            <h2 id="facts-h">Company facts</h2>
+          </div>
+          <dl class="facts-list">
+            <div><dt>Legal name</dt><dd>Foro Supply House</dd></div>
+            <div><dt>Founded</dt><dd>2026</dd></div>
+            <div><dt>Location</dt><dd>Leander, Texas (Austin area)</dd></div>
+            <div><dt>Structure</dt><dd>Owner-operated</dd></div>
+            <div><dt>Sells on</dt><dd>Amazon</dd></div>
+            <div><dt>Buying</dt><dd>Case quantities</dd></div>
+            <div><dt>Sourcing</dt><dd>Authorized suppliers only</dd></div>
+            <div><dt>Payment</dt><dd>Prepaid on first orders</dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:hello@forosupplyhouse.com">hello@forosupplyhouse.com</a></dd></div>
+            <div><dt>Phone</dt><dd><a href="tel:+15128005930">(512) 800-5930</a></dd></div>
+          </dl>
+        </aside>
       </div>
     </section>
 
     <section class="section" aria-labelledby="buy-h">
       <div class="wrap">
-        <h2 id="buy-h">Categories we buy</h2>
-        <ul class="tiles">
-          <li class="tile">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3h4v4H9zM8 7h6l2 4v9a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1v-9zM13 3h3l2 2"/></svg>
-            <h3>Household &amp; cleaning</h3>
-            <p>Detergents, paper goods, trash bags and surface cleaners.</p>
-          </li>
-          <li class="tile">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3h4v3h-4zM9 6h6v2a2 2 0 0 0 1 1.7V20a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V9.7A2 2 0 0 0 9 8zM8 13h8"/></svg>
-            <h3>Personal care</h3>
-            <p>Oral care, hair care, skin care and shaving.</p>
-          </li>
-          <li class="tile">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="M9.2 9.2l5.6 5.6"/></svg>
-            <h3>Health &amp; OTC</h3>
-            <p>Over-the-counter remedies, first aid and vitamins.</p>
-          </li>
-          <li class="tile">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9h14l-1 11a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1zM8 9V7a4 4 0 0 1 8 0v2"/></svg>
-            <h3>Grocery &amp; pantry</h3>
-            <p>Shelf-stable food, snacks, drinks and coffee.</p>
-          </li>
-          <li class="tile">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="6" cy="10" r="2"/><circle cx="10" cy="6" r="2"/><circle cx="14" cy="6" r="2"/><circle cx="18" cy="10" r="2"/><path d="M12 12c-3 0-6 4-6 6.5 0 1.5 1.2 2.5 3 2.5 1.2 0 2-.5 3-.5s1.8.5 3 .5c1.8 0 3-1 3-2.5 0-2.5-3-6.5-6-6.5z"/></svg>
-            <h3>Pet</h3>
-            <p>Pet food, treats, litter and grooming supplies.</p>
-          </li>
-          <li class="tile">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3h6v3H9zM8 6h8l1 3v11a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V9zM7 12h10M7 16h10"/></svg>
-            <h3>Baby</h3>
-            <p>Diapers, wipes, feeding and baby care.</p>
-          </li>
-        </ul>
+        <div class="section-heading">
+          <h2 id="buy-h">Categories we buy</h2>
+        </div>
+        <ol class="category-list">
+          <li><span class="line-number">01</span><h3>Household &amp; cleaning</h3><p>Detergents, paper goods, trash bags and surface cleaners</p></li>
+          <li><span class="line-number">02</span><h3>Personal care</h3><p>Oral care, hair care, skin care and shaving</p></li>
+          <li><span class="line-number">03</span><h3>Health &amp; OTC</h3><p>Over-the-counter remedies, first aid and vitamins</p></li>
+          <li><span class="line-number">04</span><h3>Grocery &amp; pantry</h3><p>Shelf-stable food, snacks, drinks and coffee</p></li>
+          <li><span class="line-number">05</span><h3>Pet</h3><p>Pet food, treats, litter and grooming supplies</p></li>
+          <li><span class="line-number">06</span><h3>Baby</h3><p>Diapers, wipes, feeding and baby care</p></li>
+        </ol>
+        <p class="category-note">And other everyday essentials. Carry a line that isn't listed? <a href="mailto:hello@forosupplyhouse.com?subject=Product%20line%20inquiry">Tell us about it</a></p>
       </div>
     </section>
 
-    <section class="section section-mint" aria-labelledby="sell-h">
-      <div class="wrap">
-        <h2 id="sell-h">Where we sell</h2>
+    <section class="section sell-section" aria-labelledby="sell-h">
+      <div class="wrap sell-row">
+        <div>
+          <h2 id="sell-h">Where we sell</h2>
+        </div>
         <ul class="stores">
           <!-- One line per storefront. To add eBay or Walmart, copy the line and change the URL and name. -->
-          <li><a class="btn" href="https://www.amazon.com/sp?seller=A1QIVORX5GTNNW">Shop us on Amazon</a></li>
+          <li><a class="btn btn-outline" href="https://www.amazon.com/sp?seller=A1QIVORX5GTNNW">Shop us on Amazon</a></li>
         </ul>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="sup-h">
-      <div class="wrap narrow">
-        <h2 id="sup-h">For suppliers and brands</h2>
-        <p>How we work with suppliers and brand owners:</p>
-        <ul class="checks">
-          <li>We buy by the case.</li>
-          <li>We follow MAP pricing and your channel rules.</li>
-          <li>We source only from authorized suppliers.</li>
-          <li>We keep every invoice.</li>
-          <li>We pay up front on first orders.</li>
-        </ul>
+    <section class="section suppliers-section" aria-labelledby="sup-h">
+      <div class="wrap suppliers-grid">
+        <div class="supplier-intro">
+          <h2 id="sup-h">For suppliers and brands</h2>
+          <p>How we work with suppliers and brand owners:</p>
+        </div>
+        <div class="commitments">
+        <ol class="commitment-list">
+          <li><span class="line-number">01</span><span>We buy by the case</span></li>
+          <li><span class="line-number">02</span><span>We follow MAP pricing and your channel rules</span></li>
+          <li><span class="line-number">03</span><span>We source only from authorized suppliers</span></li>
+          <li><span class="line-number">04</span><span>We keep every invoice</span></li>
+          <li><span class="line-number">05</span><span>We pay up front on first orders</span></li>
+        </ol>
         <a class="btn" href="mailto:hello@forosupplyhouse.com?subject=Company%20profile%20request">Request our company profile</a>
+        </div>
       </div>
     </section>
 
-    <section class="section section-rule" aria-labelledby="about-h">
-      <div class="wrap narrow">
-        <h2 id="about-h">About</h2>
+    <section class="section about-section" aria-labelledby="about-h">
+      <div class="wrap about-grid">
+        <div>
+          <h2 id="about-h">About</h2>
+        </div>
         <p>Foro Supply House was founded in 2026, is based in Texas and is owner-operated.</p>
       </div>
     </section>
@@ -118,7 +127,7 @@
 
   <footer class="site-footer" id="contact">
     <div class="wrap footer-grid">
-      <div>
+      <div class="footer-brand">
         <img src="logo/foro-logo-dark.svg" alt="Foro Supply House" width="161" height="48">
       </div>
       <address>
