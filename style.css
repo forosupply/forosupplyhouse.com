@@ -170,7 +170,7 @@ a:hover { color: var(--teal-dark); }
 @media (min-width: 62rem) {
   .hero { padding-block: 5.5rem; }
   .hero-grid { grid-template-columns: minmax(0, 1.2fr) minmax(25rem, .8fr); gap: 5rem; align-items: center; }
-  .lead { white-space: nowrap; }
+  .lead { max-width: 34rem; }
 }
 
 @media (max-width: 23.5rem) {
